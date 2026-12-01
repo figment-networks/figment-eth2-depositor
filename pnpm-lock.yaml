@@ -8,7 +8,7 @@ overrides:
   undici: ^6.28.1
   bn.js: ^5.2.3
   lodash-es: ^4.18.1
-  adm-zip: ^0.6.0
+  adm-zip: 0.6.1
 
 importers:
 
@@ -523,8 +523,8 @@ packages:
       zod:
         optional: true
 
-  adm-zip@0.6.0:
-    resolution: {integrity: sha512-XleryMhbuksdKtofnWZ9Sk+4CUTbms4Mb/EU32SZwToAyZ5RgVos/ki8n+yr0LWHOGKuakbXTuuYNHLQjhddgg==}
+  adm-zip@0.6.1:
+    resolution: {integrity: sha512-Xwrja8nx9e5o2N1my4DsKCeKpdrnACyr1wtbPxBDgGzKzKyE9kRtBFA8mWldI+RVlD7CBZNWY/wQ2+ydwOR6kQ==}
     engines: {node: '>=14.0'}
 
   aes-js@4.0.0-beta.5:
@@ -1391,7 +1391,7 @@ snapshots:
       typescript: 5.8.3
       zod: 3.25.76
 
-  adm-zip@0.6.0: {}
+  adm-zip@0.6.1: {}
 
   aes-js@4.0.0-beta.5: {}
 
@@ -1522,7 +1522,7 @@ snapshots:
       '@nomicfoundation/hardhat-zod-utils': 3.0.4(zod@3.25.76)
       '@nomicfoundation/solidity-analyzer': 0.1.2
       '@sentry/core': 9.46.0
-      adm-zip: 0.6.0
+      adm-zip: 0.6.1
       chalk: 5.6.2
       chokidar: 4.0.3
       debug: 4.4.3
